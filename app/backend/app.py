@@ -6,6 +6,8 @@ from flask import Flask, jsonify, request
 from redis import Redis
 from redis.exceptions import RedisError
 
+import utils.transport
+import utils.session
 CHOICES = ("cats", "dogs")
 
 
